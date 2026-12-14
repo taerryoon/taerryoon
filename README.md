@@ -9,5 +9,5 @@
 
 ## Contact
 
-- LinkedIn: [Terry Yoon]((https://www.linkedin.com/in/taehoon-terry-yoon/))
-- Email: [Purdue Email](yoon239@purdue.edu)
+- LinkedIn: [Terry Yoon](https://www.linkedin.com/in/taehoon-terry-yoon/)
+- Email: [Purdue Email](mailto:yoon239@purdue.edu)

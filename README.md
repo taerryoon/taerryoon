@@ -7,6 +7,7 @@
 
 - 💬 Ask me about **Marketing, market research, business development, and data analytics**
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+## Contact
+
+- LinkedIn: [Terry Yoon](YOUR_LINKEDIN_URL)
+- Email: [Purdue Email](mailto:YOUR_PURDUE_EMAIL)

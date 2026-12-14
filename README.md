@@ -13,11 +13,56 @@
 I am a Marketing student at Purdue University with a focus on data analytics, market research, and business strategy. My professional experience includes marketing, business development, and international market research. I am interested in leveraging data-driven insights to solve business problems and develop effective marketing strategies. I am currently expanding my knowledge of AI applications in business analytics and marketing decision-making.
 
 
+
 ## Education
 
 | Degree | Institution | Year |
 |--------|-------------|------|
-| B.S. in Marketing (Data Analytics) | Purdue University | May 2027 (Expected) |
+| B.S. in Marketing | Purdue University, Mitch Daniels School of Business | May 2027 (Expected) |
+
+**Concentration:** Data Analytics
+
+
+## Skills & Tech Stack
+
+### Technical Skills
+
+![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=flat-square)
+![Microsoft PowerPoint](https://img.shields.io/badge/Microsoft_PowerPoint-B7472A?style=flat-square)
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white)
+![R](https://img.shields.io/badge/R_(Basic)-276DC3?style=flat-square&logo=r&logoColor=white)
+
+### Marketing & Business Skills
+
+![Market Research](https://img.shields.io/badge/Market_Research-34495E?style=flat-square)
+![Data Analysis](https://img.shields.io/badge/Data_Analysis-34495E?style=flat-square)
+![Business Development](https://img.shields.io/badge/Business_Development-34495E?style=flat-square)
+
+## Certifications
+
+- Google AI Professional Certificate
+- Google Analytics Certification
+- Introduction to R
+- Microsoft Excel Advanced
+
+
+## Projects
+
+### AI-Powered CDC Natality Dashboard
+
+Developed an AI-powered dashboard integrating a chatbot to facilitate data exploration and interpretation of CDC natality data.
+
+**Skills:** Generative AI · Prompt Engineering · Data Visualization · Streamlit
+
+[![View Project](https://img.shields.io/badge/View_Project-24292F?style=for-the-badge&logo=github)](https://github.com/taerryoon/CDC-Dashboard-with-AIChatbot)
+
+### U.S. Provisional Natality Analytics Dashboard (2025)
+
+Created an interactive analytics dashboard to explore geographic, monthly, and demographic patterns in U.S. provisional birth data published by the CDC.
+
+**Skills:** Data Analysis · Data Visualization · Streamlit · Exploratory Data Analysis
+
+[![View Project](https://img.shields.io/badge/View_Project-24292F?style=for-the-badge&logo=github)](https://github.com/taerryoon/cdc-brirths-2025-2)
 
 ## Contact
 

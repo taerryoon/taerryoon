@@ -8,12 +8,9 @@
 
 - 💬 Ask me about **Marketing, market research, business development, and data analytics**
 
-
 ## About Me
 
-I am a Marketing student at Purdue University with a focus on data analytics, market research, and business strategy. My professional experience includes marketing, business development, and international market research. I am interested in leveraging data-driven insights to solve business problems and develop effective marketing strategies. I am currently expanding my knowledge of AI applications in business analytics and marketing decision-making.
-
-
+I am a Marketing student at Purdue University's Mitch Daniels School of Business with a concentration in Data Analytics. My professional experience includes market research, international business development, IP licensing, and sports marketing. Through internships and academic projects, I have conducted consumer research, competitive benchmarking, and data analysis to support strategic business decisions. I am interested in applying data analytics and AI-powered tools to solve marketing challenges and identify business growth opportunities.
 
 ## Education
 
@@ -62,6 +59,8 @@ Created an interactive analytics dashboard to explore geographic, monthly, and d
 **Skills:** Data Analysis · Data Visualization · Streamlit · Exploratory Data Analysis
 
 [![View Project](https://img.shields.io/badge/View_Project-24292F?style=for-the-badge&logo=github)](https://github.com/taerryoon/cdc-brirths-2025-2)
+
+- Website: [Personal Portfolio](https://taerryoon.github.io/)
 
 ## Contact
 

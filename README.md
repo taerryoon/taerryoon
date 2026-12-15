@@ -19,9 +19,7 @@ I am a Marketing student at Purdue University with a focus on data analytics, ma
 
 | Degree | Institution | Year |
 |--------|-------------|------|
-| B.S. in Marketing | Purdue University, Mitch Daniels School of Business | May 2027 (Expected) |
-
-**Concentration:** Data Analytics
+| B.S. in Marketing (Concentration: Data Analytics) | Purdue University, Mitch Daniels School of Business | May 2027 (Expected) |
 
 
 ## Skills & Tech Stack

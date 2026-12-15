@@ -1,3 +1,5 @@
+![Terry Yoon Profile Banner](github_banner_multiverse_final.png)
+
 # Hi 👋, I'm Terry Yoon
 
 ### Marketing & Data Analytics Student at Purdue University

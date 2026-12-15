@@ -1,4 +1,4 @@
-# Terry Yoon
+# Hi 👋, I'm Terry Yoon
 
 ### Marketing & Data Analytics Student at Purdue University
 

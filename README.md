@@ -1,4 +1,4 @@
-![Terry Yoon Profile Banner](github_banner_cap_enlarged.png)
+![Terry Yoon Profile Banner](github_banner_shadow_exterior_fixed.png)
 
 # Hi 👋, I'm Terry Yoon
 

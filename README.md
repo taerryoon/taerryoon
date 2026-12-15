@@ -1,5 +1,6 @@
-<h1 align="center">Hi 👋, I'm Terry Yoon</h1>
-<h3 align="center">Marketing & Data Analytics Student at Purdue University</h3>
+# Terry Yoon
+
+### Marketing & Data Analytics Student at Purdue University
 
 - 🔭 I’m currently working on **Marketing research, business analytics, and data-driven strategy projects**
 
